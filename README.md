@@ -39,7 +39,7 @@ that reflect my interests in machine learning, automation, and real-world softwa
 
 ## Featured projects
 - [Portfolio Website]((Coming soon))
-- [Ball-Bouncer Project]((Coming soon))
+- [Ball-Bouncer Project](https://github.com/dabeet-sharma/ball-bouncing-buddy)
 - [Everything-codex]((Coming soon))
 - [Magic-Mirror UI]((Coming soon))
 - [LeetCode Solutions](https://github.com/dabeet-sharma/LeetCode)
