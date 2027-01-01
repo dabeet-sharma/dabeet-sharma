@@ -1,6 +1,6 @@
 <div align="center">
 
-# Dabeet Sharma
+<p><img src="media/header.svg" width="100%" alt="Dabeet Sharma. Robotics, machine learning, embedded control."></p>
 
 Computer Science student at Columbia University. I build robots and the software that controls them: reinforcement learning, simulation, computer vision and embedded control.
 
@@ -12,6 +12,8 @@ Computer Science student at Columbia University. I build robots and the software
 ## Projects
 
 ### [WonderDuck Playground](https://github.com/dabeet-sharma/WonderDuck-Playground)
+
+<p><sub>December 2026 to now</sub></p>
 
 Reinforcement learning skills for a small bipedal robot with 14 policy-controlled joints, built on Hiwonder's open-source training code.
 
@@ -32,6 +34,8 @@ Reinforcement learning skills for a small bipedal robot with 14 policy-controlle
 
 ### [Ball Bouncing Buddy](https://github.com/dabeet-sharma/ball-bouncing-buddy)
 
+<p><sub>November to December 2026</sub></p>
+
 A four-arm robot that balances and bounces a table-tennis ball using a single camera.
 
 <p align="center">
@@ -45,6 +49,8 @@ A four-arm robot that balances and bounces a table-tennis ball using a single ca
 - Teensy 4.1 firmware driving four NEMA 17 steppers, with 3D-printed mechanics
 
 ### [Algorithm Visualizer](https://github.com/dabeet-sharma/algorithm-visualizer)
+
+<p><sub>March 2026</sub></p>
 
 Six sorting algorithms animated in the browser, in JavaScript.
 
