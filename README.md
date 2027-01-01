@@ -11,6 +11,22 @@ Computer Science student at Columbia University. I build robots and the software
 
 ## Projects
 
+### [Ball Bouncing Buddy](https://github.com/dabeet-sharma/ball-bouncing-buddy)
+
+<p><sub>July to December 2026</sub></p>
+
+A four-arm robot that balances and bounces a table-tennis ball using a single camera.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/dabeet-sharma/ball-bouncing-buddy/HEAD/docs/bounce_side.gif" width="30%" alt="Bouncing the ball on the real machine">
+<img src="https://raw.githubusercontent.com/dabeet-sharma/ball-bouncing-buddy/HEAD/docs/bounce_closeup.gif" width="30%" alt="Bouncing, close-up">
+<img src="https://raw.githubusercontent.com/dabeet-sharma/ball-bouncing-buddy/HEAD/docs/balance_side.gif" width="30%" alt="Balancing the ball">
+</p>
+
+- 500 consecutive bounces at about 300 mm on the real machine
+- 120 fps vision in Python and OpenCV on a Raspberry Pi 5
+- Teensy 4.1 firmware driving four NEMA 17 steppers, with 3D-printed mechanics
+
 ### [WonderDuck Playground](https://github.com/dabeet-sharma/WonderDuck-Playground)
 
 <p><sub>December 2026 to now</sub></p>
@@ -31,22 +47,6 @@ Reinforcement learning skills for a small bipedal robot with 14 policy-controlle
 - 3D-printable hardware
 
 <a href="https://dabeet-sharma.github.io/WonderDuck-Playground/"><img src="media/badges/demo.svg" alt="Live browser demo"></a>
-
-### [Ball Bouncing Buddy](https://github.com/dabeet-sharma/ball-bouncing-buddy)
-
-<p><sub>November to December 2026</sub></p>
-
-A four-arm robot that balances and bounces a table-tennis ball using a single camera.
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/dabeet-sharma/ball-bouncing-buddy/HEAD/docs/bounce_side.gif" width="30%" alt="Bouncing the ball on the real machine">
-<img src="https://raw.githubusercontent.com/dabeet-sharma/ball-bouncing-buddy/HEAD/docs/bounce_closeup.gif" width="30%" alt="Bouncing, close-up">
-<img src="https://raw.githubusercontent.com/dabeet-sharma/ball-bouncing-buddy/HEAD/docs/balance_side.gif" width="30%" alt="Balancing the ball">
-</p>
-
-- 500 consecutive bounces at about 300 mm on the real machine
-- 120 fps vision in Python and OpenCV on a Raspberry Pi 5
-- Teensy 4.1 firmware driving four NEMA 17 steppers, with 3D-printed mechanics
 
 ### [Algorithm Visualizer](https://github.com/dabeet-sharma/algorithm-visualizer)
 
